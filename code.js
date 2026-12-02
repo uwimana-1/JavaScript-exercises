@@ -32,3 +32,11 @@ function peopleWithAgeDrink(old) {
   
   
 };
+// function that returns the number into word
+
+function switchItUp(number){
+let array=["Zero","One","Two","Three","Four", "Five","Six","Seven", "Eight","Nine"];
+
+return array[number]??"invalid number"
+
+};
