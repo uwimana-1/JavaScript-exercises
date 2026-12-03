@@ -40,3 +40,10 @@ let array=["Zero","One","Two","Three","Four", "Five","Six","Seven", "Eight","Nin
 return array[number]??"invalid number"
 
 };
+// function that check word is palindrome
+function isPalindrome(str){
+  let orginalStr=str.toLowerCase();
+  let reversedStr=orginalStr.split("").reverse().join("");
+  return orginalStr === reversedStr
+}
+console.log(isPalindrome("mon"));
