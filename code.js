@@ -46,4 +46,22 @@ function isPalindrome(str){
   let reversedStr=orginalStr.split("").reverse().join("");
   return orginalStr === reversedStr
 }
-console.log(isPalindrome("mon"));
+// function that check the 
+function checkMarks(mark){
+
+   if(mark>80 && mark<=100){
+    return"Exellent"
+  } else if(mark>=70 && mark<79){
+    return"Very good"
+  } else if(mark>=60 && mark<69){
+    return "Good";
+  } else if (mark>=50 && mark<59){
+    return "Pass"
+  
+  } else if(mark>=0 && mark<50){
+    return "Fail"
+  }else{
+    return"Invalid"
+  }
+
+}
